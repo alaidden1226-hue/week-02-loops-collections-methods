@@ -3,8 +3,24 @@ int processedCount = 0;
 
 foreach (string packet in packets)
 {
+
+    if (packet.Equals("CORRUPT")) continue;
+    processedCount++;
+    System.Console.WriteLine($"Processed:{packet}");
     // TODO: Bruk continue for CORRUPT.
     // TODO: Prosesser resten og øk processedCount.
 }
 
 Console.WriteLine($"Processed packets: {processedCount}");
+
+/* Hovedfokus: continue
+
+En strøm med datapakker inneholder noen ødelagte pakker merket CORRUPT.
+
+Iterer gjennom arrayet og:
+
+hopp over CORRUPT med continue
+skriv Processed: ... for alle andre pakker
+tell antall gyldige pakker
+Ikke fjern elementer fra arrayet; poenget er å trene continue.
+ */

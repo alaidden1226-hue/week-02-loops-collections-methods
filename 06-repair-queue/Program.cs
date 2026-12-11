@@ -8,8 +8,12 @@ List<string> repairs = new List<string>
 };
 
 int jobNumber = 1;
-
+Console.WriteLine("Jobs :");
 foreach (string repair in repairs)
 {
+    if (repair.Contains("CANCELLED")) continue;
+
+        Console.WriteLine($"Job {jobNumber}: {repair}");      
+        jobNumber++;  
     // TODO: Hopp over kansellerte jobber og nummerer resten.
 }

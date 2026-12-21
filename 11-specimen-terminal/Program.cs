@@ -50,7 +50,8 @@ while (!exit)
         break;
 
         case  "QUIT":exit=true;break;
-
+        default: Console.WriteLine("unknown command ");  break;
+            
 
     }
 
